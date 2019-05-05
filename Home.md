@@ -6,10 +6,10 @@
 
 ### 方法1：如果网址打不开，请多尝试几个
 
-### http://www.se4747.vip/
-### http://www.se7777.vip/
-### http://www.aibiav6.com/
-### http://www.av5518.com/
+### http://www.se5757.vip/
+### http://www.se8787.vip/
+### http://www.aibiav7.com/
+### http://www.av5513.com/
 
 ### 方法2：邮件回复
 
