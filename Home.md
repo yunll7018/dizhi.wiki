@@ -8,9 +8,9 @@
 
 # [安卓版APP下载](http://182.61.168.111/5123x.apk )
 ### http://www.se5757.vip/
-### http://www.se8885.com/
-### http://www.aibiav3.com/
-### http://www.av5516.com/
+### http://www.se8883.com/
+### http://www.aibiav2.com/
+### http://www.av5514.com/
 
 ### 方法2：邮件回复
 
