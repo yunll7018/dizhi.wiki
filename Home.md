@@ -7,10 +7,11 @@
 ### 方法1：如果网址打不开，请多尝试几个
 
 # [安卓版APP下载](http://182.61.168.111/5123x.apk )
-### http://www.se9797.vip/
+# [苹果版APP下载](https://i8cv.com/app/jj )
+### http://www.se6767.vip/
 ### http://154.219.220.1/
-### http://www.q2256.com/
-### http://www.mo5218.com/
+### http://www.qjjk88.com/
+### http://www.dgbtt.com/
 
 ### 方法2：邮件回复
 
