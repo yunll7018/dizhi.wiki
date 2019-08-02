@@ -6,12 +6,13 @@
 
 ### 方法1：如果网址打不开，请多尝试几个
 
-# [安卓版APP下载](http://182.61.168.111/5123x.apk )
+# [安卓版APP下载](http://23.104.170.254/5123x.apk )
 # [苹果版APP下载](https://i8cv.com/app/jj )
 ### http://www.se6767.vip/
 ### http://154.219.220.1/
-### http://www.qjjk88.com/
-### http://www.dgbtt.com/
+### http://www.av5513.com/
+### http://www.se8787.com/
+### http://www.aibiav5.com/
 
 ### 方法2：邮件回复
 
