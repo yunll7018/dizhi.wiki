@@ -8,11 +8,11 @@
 
 # [安卓版APP下载](http://23.104.170.254/5123x.apk )
 # [苹果版APP下载](https://i8cv.com/app/jj )
-### http://www.se6767.vip/
+### http://www.aibiav7.com/
 ### http://154.219.220.1/
-### http://www.av5513.com/
-### http://www.se8787.com/
-### http://www.aibiav5.com/
+### http://www.av5516.com/
+### http://www.se1717.com/
+### http://www.aibiav9.com/
 
 ### 方法2：邮件回复
 
