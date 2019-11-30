@@ -7,11 +7,8 @@
 ### 方法1：如果网址打不开，请多尝试几个
 
 # [安卓版APP下载](http://174.139.53.195:8990/5123x.apk )
-### http://www.fjmas.com/
-### http://www.ggnnz.com/
-### http://www.qqxff.com/
-### http://www.dxzmy.com/
-### http://www.aibiav6.com/
+### http://www.aibiav1.com/
+### http://www.aibiav8.com/
 
 ### 方法2：邮件回复
 
